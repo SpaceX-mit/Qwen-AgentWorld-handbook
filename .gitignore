@@ -1,0 +1,28 @@
+# 大文件 / 缓存
+Qwen-AgentWorld/AgentWorldBench/.cache/
+Qwen-AgentWorld/AgentWorldBench/*.jsonl
+Qwen-AgentWorld/AgentWorldBench_small/*.jsonl
+Qwen-AgentWorld/results/*.jsonl
+Qwen-AgentWorld/results/predictions_small.jsonl
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+.pytest_cache/
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# 日志
+*.log
+/tmp/
+
+# 编辑器
+.vscode/
+.idea/
+*.swp
+*.swo
