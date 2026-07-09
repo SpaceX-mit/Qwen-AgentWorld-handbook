@@ -162,7 +162,15 @@ Qwen-AgentWorld 论文的关键创新点：
 
 ## 5. 性能对比
 
+> **数据来源**：本节 5.1（主表）和 5.2（应用效果表）均直接转引自 [Qwen-AgentWorld 官方 README](https://github.com/QwenLM/Qwen-AgentWorld)（路径：`Qwen-AgentWorld/README.md` 第 60–135 行）。该 README 进一步指向：
+> - 📑 技术报告：<http://arxiv.org/abs/2606.24597>
+> - 📖 博客：<https://qwen.ai/blog?id=qwen-agentworld>
+>
+> 如下两个表是 1:1 抄录，**未做任何数据修改**。引用的目的是方便对比阅读，原文出处以上游为准。
+
 ### 5.1 AgentWorldBench（5 维平均归一化 0-100，↑）
+>
+> *Source: [QwenLM/Qwen-AgentWorld README § Performance](https://github.com/QwenLM/Qwen-AgentWorld#performance)*
 
 | 模型 | MCP | Search | Term. | SWE | Android | Web | OS | **Overall** |
 |:------|:---:|:------:|:-----:|:---:|:-------:|:---:|:--:|:-----------:|
@@ -185,6 +193,8 @@ Qwen-AgentWorld 论文的关键创新点：
 - 35B-A3B 比同架构 Qwen3.5-35B-A3B（无 LWM 训练）**+8.66**。
 
 ### 5.2 应用效果
+>
+> *Source: [QwenLM/Qwen-AgentWorld README § Applications](https://github.com/QwenLM/Qwen-AgentWorld#applications)*
 
 | 场景 | 提升 |
 |------|------|
@@ -297,6 +307,31 @@ Python:  3.14.4
 ---
 
 ## 8. 引用
+
+### 8.1 官方源
+
+本文档涉及的所有外部资料均来自以下官方出处：
+
+| 资产 | 来源 | 路径/链接 |
+|------|------|----------|
+| Qwen-AgentWorld 代码 | GitHub | <https://github.com/QwenLM/Qwen-AgentWorld> |
+| Qwen-AgentWorld 博客 | Qwen 官方博客 | <https://qwen.ai/blog?id=qwen-agentworld> |
+| Qwen-AgentWorld 技术报告 | arXiv | <http://arxiv.org/abs/2606.24597> |
+| Qwen-AgentWorld-35B-A3B 模型 | HuggingFace | <https://huggingface.co/Qwen/Qwen-AgentWorld-35B-A3B> |
+| Qwen-AgentWorld-397B-A17B 模型 | HuggingFace | <https://huggingface.co/Qwen/Qwen-AgentWorld-397B-A17B> |
+| AgentWorldBench 数据集 | HuggingFace Dataset | <https://huggingface.co/datasets/Qwen/AgentWorldBench> |
+| ModelScope 镜像集合 | ModelScope | <https://modelscope.cn/collections/Qwen/qwen-agentworld> |
+
+### 8.2 各节资料出处
+
+- **§3 核心思想**：综合自官方博客 + 技术报告
+- **§4 评估基准**：综合自官方博客 + eval/ 目录下的 prompt 模板
+- **§5.1 AgentWorldBench 性能表**：转引自 [Qwen-AgentWorld README § Performance](https://github.com/QwenLM/Qwen-AgentWorld#performance)（`README.md` 第 60–82 行，1:1 抄录）
+- **§5.2 应用效果表**：转引自 [Qwen-AgentWorld README § Applications](https://github.com/QwenLM/Qwen-AgentWorld#applications)（`README.md` 第 84–125 行，1:1 抄录）
+- **§6 仓库代码结构**：本地克隆后对源码 1:1 描述
+- **§7 本地实测**：本机实测结果，与上述官方数据无关联
+
+### 8.3 BibTeX 引用
 
 ```bibtex
 @article{zuo2026qwen,
